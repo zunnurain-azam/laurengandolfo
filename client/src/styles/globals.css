@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Dancing+Script:wght@500;700&family=Great+Vibes&family=Alex+Brush&family=Cutive+Mono&family=Jost:wght@200;300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Chelsea+Market&family=Dancing+Script:wght@400..700&display=swap');
+
+/* ✅ Tailwind v4 ka naya tarika */
+@import "tailwindcss";
+
+/* globals.css mein yeh add karein */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* Navbar ki height ke hisaab se */
+}
+
+/* Agar mobile par navbar height different hai to */
+@media (max-width: 768px) {
+  html {
+    scroll-padding-top: 64px; /* Mobile navbar height */
+  }
+}
+
+/* ✅ Custom theme v4 mein */
+@theme {
+  --color-bg: #C2B5A8;
+  --color-ink: #1A1714;
+  --color-ink-soft: #7A706A;
+  --color-cream: #FAF8F4;
+  --color-rose: #C97A60;
+  --color-rose-dark: #A85D44;
+  --color-blush: #E8C4B4;
+  --color-blush-light: #F5E6DE;
+  --color-border: #E0D8D0;
+  
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-script: 'Dancing Script', cursive;
+  --font-cutive: 'Cutive Mono', monospace;
+   --font-great-vibes: 'Great Vibes', cursive;
+   --font-alex-brush: 'Alex Brush', cursive;
+  --font-sans: 'Jost', system-ui, sans-serif;
+}
+
+/* Your existing styles */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --taupe-bg:    #C2B5A8;
+  --ink:         #1A1714;
+  --ink-soft:    #7A706A;
+  --cream:       #FAF8F4;
+  --rose:        #C97A60;
+  --rose-dark:   #A85D44;
+  --blush:       #E8C4B4;
+  --blush-light: #F5E6DE;
+  --border:      #E0D8D0;
+
+  --ff-serif:  'Cormorant Garamond', Georgia, serif;
+  --ff-script: 'Dancing Script', cursive;
+  --ff-sans:   'Jost', system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--ff-sans);
+  background: var(--taupe-bg);
+  color: var(--ink);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.dancing{
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
