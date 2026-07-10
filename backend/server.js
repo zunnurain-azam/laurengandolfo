@@ -1,3 +1,4 @@
+import "./loadEnv.js";
 import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
@@ -16,7 +17,6 @@ import aboutRoutes from "./routes/aboutRoutes.js";
 import heroRoutes from "./routes/heroRoutes.js";
 import contactRoutes from "./routes/contactRoutes.js";
 
-dotenv.config();
 connectDB();
 
 const app = express();
